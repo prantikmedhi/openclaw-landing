@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenClaw - Your AI Assistant Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🦴</span>
+                <span class="logo-text">OpenClaw</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#showcase">Showcase</a>
+                <a href="#docs">Docs</a>
+                <a href="https://github.com/openclaw/openclaw" target="_blank" rel="noopener">GitHub</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Your AI assistant, <span class="gradient-text">your way</span></h1>
+                    <p class="hero-subtitle">
+                        OpenClaw is a personal AI assistant platform that runs locally,
+                        respects your privacy, and gives you full control over your data and workflows.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#docs" class="btn primary">Get Started</a>
+                        <a href="https://github.com/openclaw/openclaw" target="_blank" rel="noopener" class="btn secondary">
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <div class="terminal-buttons">
+                                <span class="terminal-button red"></span>
+                                <span class="terminal-button yellow"></span>
+                                <span class="terminal-button green"></span>
+                            </div>
+                            <div class="terminal-title">ClawTerm</div>
+                        </div>
+                        <div class="terminal-body">
+                            <pre><code><span class="prompt">$</span> openclaw --help</code></pre>
+                            <pre><code>🦞 OpenClaw 2026.3.13 — I'll butter your workflow like a lobster roll</code></pre>
+                            <pre><code><span class="prompt">$</span> openclaw status</code></pre>
+                            <pre><code>📊 SESSION STATUS</code></pre>
+                            <pre><code>┌─ Model: openrouter/free</code></pre>
+                            <pre><code>├─ Channel: whatsapp</code></pre>
+                            <pre><code>├─ Workspace: /Users/you/.openclaw/workspace</code></pre>
+                            <pre><code>└─ Status: 🟢 Running</code></pre>
+                            <pre><code><span class="prompt">$</span> <span class="cursor">▋</span></code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <h2>Why OpenClaw?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🔒</div>
+                        <h3>Privacy First</h3>
+                        <p>Your data stays on your machine. No cloud snooping, no data mining. Full control over your personal information.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔌</div>
+                        <h3>Extensible</h3>
+                        <p>Plugins, skills, and custom agents. Extend OpenClaw to work with any API, service, or tool you need.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌐</div>
+                        <h3>Multi-Channel</h3>
+                        <p>Works across WhatsApp, Telegram, Discord, Signal, and more. Stay connected wherever you are.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🤖</div>
+                        <h3>AI Flexibility</h3>
+                        <p>Use any AI model—OpenAI, Anthropic, local LLMs, or free models. Switch providers with a config change.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🛠️</div>
+                        <h3>Developer Friendly</h3>
+                        <p>Built for developers who want to automate, script, and customize. Full CLI, API, and SDK access.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🚀</div>
+                        <h3>Easy Deployment</h3>
+                        <p>Deploy your assistant anywhere—your laptop, a Raspberry Pi, or a cloud server with one command.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="showcase" class="showcase">
+            <div class="container">
+                <h2>OpenClaw in Action</h2>
+                <div class="showcase-grid">
+                    <div class="showcase-item">
+                        <div class="showcase-visual">
+                            <div class="terminal-small">
+                                <div class="terminal-header small">
+                                    <div class="terminal-buttons">
+                                        <span class="terminal-button red"></span>
+                                        <span class="terminal-button yellow"></span>
+                                        <span class="terminal-button green"></span>
+                                    </div>
+                                </div>
+                                <div class="terminal-body">
+                                    <pre><code>$ openclaw agents list</code></pre>
+                                    <pre><code>Agents:
+                                    └─ main (default)</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                        <h4>Multi-Agent Support</h4>
+                        <p>Run multiple isolated agents with different identities, permissions, and models.</p>
+                    </div>
+                    <div class="showcase-item">
+                        <div class="showcase-visual">
+                            <div class="terminal-small">
+                                <div class="terminal-header small">
+                                    <div class="terminal-buttons">
+                                        <span class="terminal-button red"></span>
+                                        <span class="terminal-button yellow"></span>
+                                        <span class="terminal-button green"></span>
+                                    </div>
+                                </div>
+                                <div class="terminal-body">
+                                    <pre><code>$ openclaw skills list</code></pre>
+                                    <pre><code>✓ apple-notes</code></pre>
+                                    <pre><code>✓ apple-reminders</code></pre>
+                                    <pre><code>✓ github</code></pre>
+                                    <pre><code>✓ weather</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                        <h4>Rich Skill Library</h4>
+                        <p>Access dozens of built-in skills for Gmail, Calendar, GitHub, and more.</p>
+                    </div>
+                    <div class="showcase-item">
+                        <div class="showcase-visual">
+                            <div class="terminal-small">
+                                <div class="terminal-header small">
+                                    <div class="terminal-buttons">
+                                        <span class="terminal-button red"></span>
+                                        <span class="terminal-button yellow"></span>
+                                        <span class="terminal-button green"></span>
+                                    </div>
+                                </div>
+                                <div class="terminal-body">
+                                    <pre><code>$ openclaw sessions spawn</code></pre>
+                                    <pre><code>🎯 Spawned sub-agent</code></pre>
+                                    <pre><code>   Task: Code review</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                        <h4>Sub-Agent Orchestration</h4>
+                        <p>Spawn background agents for heavy lifting while you keep working.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="docs" class="cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to get started?</h2>
+                    <p>Join the OpenClaw community and take control of your AI assistant.</p>
+                    <div class="cta-actions">
+                        <a href="https://docs.openclaw.ai" target="_blank" rel="noopener" class="btn primary">Read the Docs</a>
+                        <a href="https://github.com/openclaw/openclaw" target="_blank" rel="noopener" class="btn secondary">GitHub Repository</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 OpenClaw. Open source, privacy-first AI assistant.</p>
+            <p>Built with 🦴 by the community.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "openclaw-landing",
+  "version": "1.0.0",
+  "description": "Landing page for OpenClaw - Your AI Assistant Platform",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build step required for static site'",
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "openclaw",
+    "ai",
+    "assistant",
+    "landing-page"
+  ],
+  "author": "OpenClaw Community",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/prantikmedhi/openclaw-landing.git"
+  }
+}
